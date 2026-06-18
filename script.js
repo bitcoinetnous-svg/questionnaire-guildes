@@ -66,166 +66,101 @@ const GUILDES = {
   },
 };
 
-/* ---------- 15 QUESTIONS — 3 RÉPONSES CHACUNE ---------- */
+/* ---------- 9 QUESTIONS — 3 RÉPONSES CHACUNE ---------- */
 const QUESTIONS = [
 
-  /* ACTE I — L'APPEL */
   {
     etape: 'Acte I — L\'Appel',
-    titre: 'La fissure dans le royaume',
-    texte: 'La grande Cité continue de tourner. Les marchands vendent. Les scribes commentent. Les intendants promettent que tout est sous contrôle.\n\nMais toi, au milieu de la place, tu vois une fissure courir le long des murs.\n\nQue fais-tu ?',
+    titre: 'Où j\'en suis',
+    texte: 'Aujourd\'hui, dans mon parcours pour plus de souveraineté, je suis plutôt…',
     choix: [
-      { texte: 'Je m\'arrête. Je sens que quelque chose cloche, mais je ne comprends pas encore d\'où vient la faille.', guilde: 'eveilles' },
-      { texte: 'Je m\'approche. J\'ai compris que cette fissure traverse aussi ma propre vie.', guilde: 'gardiens' },
-      { texte: 'Je quitte la place. Ce royaume ne se réparera pas avec des discours : il faut bâtir ailleurs.', guilde: 'batisseurs' },
-    ],
-  },
-  {
-    etape: 'Acte I — L\'Appel',
-    titre: 'Le bruit des chaînes',
-    texte: 'Au loin, tu entends un bruit métallique. Ce ne sont pas des chaînes visibles. Ce sont celles des habitudes, des dettes, des injonctions, des carrières subies, des peurs bien habillées.\n\nElles ne blessent pas le corps. Elles usent l\'âme.\n\nQuelle chaîne reconnais-tu en premier ?',
-    choix: [
-      { texte: 'La chaîne du brouillard : je ne sais plus vraiment ce qui est vrai, faux, solide ou fragile.', guilde: 'eveilles' },
-      { texte: 'La chaîne de la dissonance : je vis trop loin de ce que je crois juste.', guilde: 'gardiens' },
-      { texte: 'La chaîne de la solitude : je ne manque pas d\'idées, je manque de compagnons pour bâtir.', guilde: 'batisseurs' },
+      { texte: 'Je découvre et je cherche des repères fiables.', guilde: 'eveilles' },
+      { texte: 'J\'ai compris, mais je n\'ai pas encore structuré mon action.', guilde: 'gardiens' },
+      { texte: 'Je veux construire du concret avec d\'autres.', guilde: 'batisseurs' },
     ],
   },
   {
     etape: 'Acte I — L\'Appel',
-    titre: 'Les messagers du vieux monde',
-    texte: 'Trois messagers t\'arrêtent à la sortie de la Cité.\n\n"Ne t\'inquiète pas, nous décidons pour toi."\n"Ta sécurité dépend de ton obéissance."\n"Tu es libre, tant que tu choisis parmi nos options."\n\nComment réponds-tu ?',
+    titre: 'Mon entourage',
+    texte: 'Dans mon entourage, ce qui me freine le plus aujourd\'hui, c\'est…',
     choix: [
-      { texte: 'Je doute. Leurs paroles sonnent faux, mais je n\'ai pas encore les armes pour leur répondre.', guilde: 'eveilles' },
-      { texte: 'Je comprends leur jeu. Et plus je le comprends, plus il devient difficile de continuer comme avant.', guilde: 'gardiens' },
-      { texte: 'Je ne débats plus avec les geôliers. Je cherche ceux qui construisent des portes de sortie.', guilde: 'batisseurs' },
+      { texte: 'Je n\'ai pas encore les mots simples pour expliquer ce que je découvre.', guilde: 'eveilles' },
+      { texte: 'Je me sens souvent seul et incompris.', guilde: 'gardiens' },
+      { texte: 'Je manque de personnes avec qui booster mes projets.', guilde: 'batisseurs' },
     ],
   },
 
-  /* ACTE II — LE BROUILLARD FIAT */
   {
     etape: 'Acte II — Le Brouillard Fiat',
-    titre: 'La brume des fausses pièces',
-    texte: 'Tu entres dans une vallée couverte de brume. À chaque pas, des pièces tombent du ciel. Tout le monde semble plus riche. Pourtant, les maisons deviennent inaccessibles, les paniers se vident plus vite, les anciens perdent leur épargne.\n\nUn panneau indique : "Bienvenue dans le royaume de l\'argent facile."\n\nQuelle vérité découvres-tu dans la brume ?',
+    titre: 'Ce qui me bloque',
+    texte: 'Ce qui me freine le plus aujourd\'hui, c\'est…',
     choix: [
-      { texte: 'Je comprends qu\'il y a un piège, mais je ne sais pas encore comment il fonctionne.', guilde: 'eveilles' },
-      { texte: 'Je vois que l\'argent truqué déforme les choix, détruit l\'épargne et rend les gens dépendants.', guilde: 'gardiens' },
-      { texte: 'Je vois surtout l\'urgence de bâtir des refuges hors de cette brume : outils, réseaux, communautés.', guilde: 'batisseurs' },
-    ],
-  },
-  {
-    etape: 'Acte II — Le Brouillard Fiat',
-    titre: 'Le coffre percé',
-    texte: 'Tu arrives devant ton coffre. Tu l\'avais rempli avec ton travail, ton temps, tes efforts.\n\nMais le fond est percé.\n\nChaque année, une partie disparaît. Personne ne force la serrure. Personne ne laisse de trace. Pourtant, le trésor fuit.\n\nQue décides-tu ?',
-    choix: [
-      { texte: 'Je veux d\'abord comprendre qui a percé le coffre et pourquoi personne n\'en parle clairement.', guilde: 'eveilles' },
-      { texte: 'Je veux reprendre la garde de mon trésor et ne plus dépendre de ceux qui tiennent les clés.', guilde: 'gardiens' },
-      { texte: 'Je veux apprendre à bâtir des coffres que mes proches et ma communauté pourront transmettre.', guilde: 'batisseurs' },
+      { texte: 'Trop de confusion, pas assez d\'informations claires.', guilde: 'eveilles' },
+      { texte: 'Trop de réflexion, pas assez d\'action.', guilde: 'gardiens' },
+      { texte: 'Trop de projets, pas assez de partenaires.', guilde: 'batisseurs' },
     ],
   },
   {
     etape: 'Acte II — Le Brouillard Fiat',
-    titre: 'La pièce orange',
-    texte: 'Au cœur de la vallée, tu trouves une pièce étrange. Elle ne promet rien. Elle ne supplie personne. Elle ne change pas ses règles pour plaire au roi.\n\nElle attend simplement que tu comprennes.\n\nQue vois-tu dans cette pièce ?',
+    titre: 'Ce que je cherche',
+    texte: 'Pour avancer, je cherche surtout…',
     choix: [
-      { texte: 'Un artefact mystérieux. Je sens qu\'il est important, mais je ne connais pas encore son pouvoir.', guilde: 'eveilles' },
-      { texte: 'Une clé de souveraineté : rareté, responsabilité, temps long, liberté sans permission.', guilde: 'gardiens' },
-      { texte: 'Une pierre de fondation pour rebâtir des liens, des échanges et des communautés sur la vérité.', guilde: 'batisseurs' },
+      { texte: 'De l\'information fiable pour comprendre sans me perdre.', guilde: 'eveilles' },
+      { texte: 'Une méthode simple pour passer à l\'action.', guilde: 'gardiens' },
+      { texte: 'Une dynamique collective orientée projet.', guilde: 'batisseurs' },
     ],
   },
 
-  /* ACTE III — LA CLÉ */
   {
     etape: 'Acte III — La Clé',
-    titre: 'La porte sans gardien',
-    texte: 'Tu arrives devant une immense porte. Aucun soldat. Aucun guichet. Aucun formulaire. Aucune autorisation.\n\nSur la pierre, une phrase est gravée :\n"Tu peux passer. Mais personne ne portera la clé à ta place."\n\nQue fais-tu ?',
+    titre: 'Ce que je veux arrêter',
+    texte: 'Aujourd\'hui, je veux surtout arrêter de…',
     choix: [
-      { texte: 'Je reste devant la porte. J\'ai envie d\'entrer, mais je ne sais pas encore comment porter cette responsabilité.', guilde: 'eveilles' },
-      { texte: 'Je prends la clé. Elle est lourde, mais je comprends que ma liberté commence ici.', guilde: 'gardiens' },
-      { texte: 'Je franchis la porte, puis je me retourne : d\'autres doivent apprendre à tenir leur propre clé.', guilde: 'batisseurs' },
-    ],
-  },
-  {
-    etape: 'Acte III — La Clé',
-    titre: 'Le sablier des générations',
-    texte: 'Dans une salle silencieuse, un sablier immense laisse tomber son sable. Chaque grain est une heure de ta vie. Une décision. Un achat. Un renoncement. Une discipline. Une transmission.\n\nUne voix murmure : "Ce que tu ne construis pas aujourd\'hui devra être subi demain."\n\nQuel serment fais-tu devant le sablier ?',
-    choix: [
-      { texte: 'Je veux sortir de l\'urgence permanente et comprendre ce qui mérite vraiment mon temps.', guilde: 'eveilles' },
-      { texte: 'Je veux apprendre à bâtir sur plusieurs années, même si le monde me pousse à tout consommer maintenant.', guilde: 'gardiens' },
-      { texte: 'Je veux construire pour plus grand que moi : mes proches, mes enfants, ma communauté, ceux qui viendront après.', guilde: 'batisseurs' },
+      { texte: 'Me perdre dans du contenu de piètre qualité.', guilde: 'eveilles' },
+      { texte: 'Tourner en boucle entre colère, doute et découragement.', guilde: 'gardiens' },
+      { texte: 'Parler de souveraineté sans obtenir de résultats.', guilde: 'batisseurs' },
     ],
   },
   {
     etape: 'Acte III — La Clé',
-    titre: 'L\'inventaire du voyageur',
-    texte: 'Avant de continuer, tu dois vider ton sac.\n\nTu y trouves ton temps. Ton argent. Ton attention. Tes compétences. Ton énergie. Tes relations. Tes dépendances.\n\nCertaines choses t\'appartiennent vraiment. D\'autres sont encore tenues par des mains invisibles.\n\nQue découvres-tu dans ton sac ?',
+    titre: 'Ce dont j\'ai besoin maintenant',
+    texte: 'Là, maintenant, j\'ai besoin de…',
     choix: [
-      { texte: 'Je découvre surtout mes dépendances. Certaines me surprennent, d\'autres m\'inquiètent.', guilde: 'eveilles' },
-      { texte: 'Je vois les domaines où j\'ai déjà commencé à reprendre la main.', guilde: 'gardiens' },
-      { texte: 'Je vois les ressources que je peux organiser pour bâtir, transmettre et devenir plus utile.', guilde: 'batisseurs' },
+      { texte: 'Une carte claire des premiers pas.', guilde: 'eveilles' },
+      { texte: 'Un plan d\'action réaliste.', guilde: 'gardiens' },
+      { texte: 'Un cercle de pairs pour bâtir sérieusement.', guilde: 'batisseurs' },
     ],
   },
 
-  /* ACTE IV — LE MIROIR */
   {
     etape: 'Acte IV — Le Miroir',
-    titre: 'Le miroir qui ne ment pas',
-    texte: 'Tu entres dans une pièce sans fenêtre. Au centre, un miroir.\n\nMais il ne montre pas ton visage. Il montre ta vie réelle.\n\nTon travail. Tes compromis. Tes silences. Tes choix. Tes valeurs. Tes renoncements.\n\nQue révèle le miroir ?',
+    titre: 'Ce que je suis prêt à faire',
+    texte: 'Pour avancer, je suis prêt à…',
     choix: [
-      { texte: 'Une image trouble : je sens que quelque chose n\'est pas aligné, mais je dois encore le nommer.', guilde: 'eveilles' },
-      { texte: 'Une fracture nette : je ne peux plus ignorer l\'écart entre mes valeurs et ma vie.', guilde: 'gardiens' },
-      { texte: 'Une métamorphose commencée : je vois déjà les choix que j\'ai faits pour redevenir cohérent.', guilde: 'batisseurs' },
+      { texte: 'M\'informer et me former sérieusement.', guilde: 'eveilles' },
+      { texte: 'Choisir mes priorités et m\'y tenir.', guilde: 'gardiens' },
+      { texte: 'Partager mes projets avec d\'autres.', guilde: 'batisseurs' },
     ],
   },
   {
     etape: 'Acte IV — Le Miroir',
-    titre: 'Les trois sentiers',
-    texte: 'Le miroir disparaît. Trois sentiers s\'ouvrent.\n\nLe premier descend vers une bibliothèque enfouie.\nLe deuxième mène vers une tour où brûle une forge intérieure.\nLe troisième rejoint une route pleine de voix, de feux et de chantiers.\n\nQuel sentier prends-tu ?',
+    titre: 'Le cadre qui m\'aiderait',
+    texte: 'Le cadre qui me ferait vraiment progresser, c\'est…',
     choix: [
-      { texte: 'La bibliothèque : je veux comprendre les règles cachées du monde dans lequel je vis.', guilde: 'eveilles' },
-      { texte: 'La forge : je veux transformer ce que j\'ai compris en décisions, routines et stratégie de vie.', guilde: 'gardiens' },
-      { texte: 'La route des chantiers : je veux rejoindre ceux qui construisent déjà.', guilde: 'batisseurs' },
-    ],
-  },
-  {
-    etape: 'Acte IV — Le Miroir',
-    titre: 'Le pont de l\'inconfort',
-    texte: 'Pour quitter l\'ancien monde, tu dois traverser un pont suspendu. Derrière toi : le connu, même s\'il t\'étouffe. Devant toi : l\'inconnu, même s\'il t\'appelle.\n\nLe vent se lève. Le pont bouge. Personne ne peut traverser à ta place.\n\nComment avances-tu ?',
-    choix: [
-      { texte: 'Je pose un pied, puis je m\'arrête. J\'ai besoin de repères avant d\'aller plus loin.', guilde: 'eveilles' },
-      { texte: 'J\'avance lentement. J\'ai peur, mais je préfère l\'inconfort du vrai à la sécurité du faux.', guilde: 'gardiens' },
-      { texte: 'Je traverse, puis je commence déjà à tendre des cordes pour ceux qui passeront après moi.', guilde: 'batisseurs' },
+      { texte: 'Des contenus courts, clairs et bien ordonnés.', guilde: 'eveilles' },
+      { texte: 'Un accompagnement pour transformer ma lucidité en action.', guilde: 'gardiens' },
+      { texte: 'Une dynamique de groupe engagée, avec rythme, entraide et objectifs.', guilde: 'batisseurs' },
     ],
   },
 
-  /* ACTE V — LA GUILDE */
   {
     etape: 'Acte V — La Guilde',
-    titre: 'Le feu au-delà de la montagne',
-    texte: 'Après une longue marche, tu aperçois une lumière. Ce n\'est pas un palais. Ce n\'est pas une administration. Ce n\'est pas une armée.\n\nC\'est un feu de camp.\n\nAutour, des voyageurs parlent librement. Ils respectent les mêmes principes : vérité, responsabilité, liberté, coopération.\n\nQuelle place prends-tu autour du feu ?',
+    titre: 'Ma prochaine étape idéale',
+    texte: 'Ma prochaine étape idéale serait de…',
     choix: [
-      { texte: 'Je reste encore à distance. J\'observe, j\'écoute, j\'essaie de comprendre les codes du campement.', guilde: 'eveilles' },
-      { texte: 'Je m\'assois près du feu. Pour la première fois depuis longtemps, je me sens moins seul.', guilde: 'gardiens' },
-      { texte: 'J\'ajoute du bois au feu. Je veux nourrir cette communauté et aider d\'autres voyageurs à la trouver.', guilde: 'batisseurs' },
-    ],
-  },
-  {
-    etape: 'Acte V — La Guilde',
-    titre: 'Les trois objets',
-    texte: 'Au matin, un ancien de la guilde dépose trois objets devant toi.\n\nUne carte.\nUne boussole.\nUn marteau.\n\nIl te dit : "Ne choisis pas celui qui brille. Choisis celui dont tu as besoin pour la suite."\n\nQuel objet prends-tu ?',
-    choix: [
-      { texte: 'La carte : je dois comprendre le territoire avant de choisir ma route.', guilde: 'eveilles' },
-      { texte: 'La boussole : je dois aligner mes choix avec mes valeurs et retrouver mon cap.', guilde: 'gardiens' },
-      { texte: 'Le marteau : je suis prêt à bâtir avec d\'autres.', guilde: 'batisseurs' },
-    ],
-  },
-  {
-    etape: 'Acte V — La Guilde',
-    titre: 'La phrase gravée dans la pierre',
-    texte: 'À la fin du chemin, tu trouves une pierre blanche. Chaque voyageur y grave une phrase. Pas une promesse au monde. Un engagement envers lui-même.\n\nDans un an, quelle phrase veux-tu pouvoir graver ?',
-    choix: [
-      { texte: '"J\'ai enfin compris le monde qui m\'enfermait."', guilde: 'eveilles' },
-      { texte: '"J\'ai repris la garde de ma vie."', guilde: 'gardiens' },
-      { texte: '"J\'ai bâti avec d\'autres une voie que nous n\'avions pas trouvée."', guilde: 'batisseurs' },
+      { texte: 'Avoir acquis des bases et identifié les bonnes sources.', guilde: 'eveilles' },
+      { texte: 'Avoir défini mon plan d\'action.', guilde: 'gardiens' },
+      { texte: 'Avoir construit ma dynamique autour de Bitcoin.', guilde: 'batisseurs' },
     ],
   },
 ];
