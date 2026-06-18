@@ -245,11 +245,11 @@ function showTransitionScreen(nextIndex, isResult, onDone) {
     return;
   }
 
-  /* --- Phase 1 : fondu sortant de la carte (si on est sur l'écran questionnaire) --- */
+  /* --- Phase 1 : masquer la carte pendant toute la transition
+     (que l'on vienne de l'accueil ou d'une autre question, la carte
+     ne doit jamais rester visible — même vide — sous l'écran de transition) --- */
   var fromQuest = screens.quest.classList.contains('active');
-  if (fromQuest) {
-    card.classList.add('card-exit');
-  }
+  card.classList.add('card-exit');
 
   setTimeout(function() {
 
